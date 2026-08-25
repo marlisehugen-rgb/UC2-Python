@@ -1,0 +1,2 @@
+maça='vermelha'
+print(maça)
